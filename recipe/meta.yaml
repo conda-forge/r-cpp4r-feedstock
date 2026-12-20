@@ -3,7 +3,7 @@
 
 package:
   name: r-cpp4r
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ada05a44b6f185a161591d2da668458b396ff12633a02ffd1a7dd12163d5cf77
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
